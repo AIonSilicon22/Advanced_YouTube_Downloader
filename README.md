@@ -15,7 +15,7 @@ For users who only want to use the application without technical setup:
 Windows Users:
 Download the executable application from Releases:
 
-[https://github.com/YOUR_USERNAME/advanced-youtube-downloader/releases](https://github.com/AIonSilicon22/Advanced_YouTube_Downloader.git)
+[https://github.com/YOUR_USERNAME/advanced-youtube-downloader/releases](https://github.com/AIonSilicon22/Advanced_YouTube_Downloader/archive/refs/tags/v1.zip)
 
 After downloading:
 
